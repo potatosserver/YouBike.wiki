@@ -2,7 +2,6 @@
 **一個簡單、美觀、低流量的YouBike站點搜尋器**
 
 ---
-![](https://potatosserver.github.io/YouBike/img/home.png)
 
 **簡介**
 
